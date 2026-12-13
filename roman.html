@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le Voyage d'une Page Web — roman</title>
+<meta name="description" content="Un roman court : une nuit, une boutique, un clic — et le voyage invisible qui se joue entre les deux.">
+<style>
+  :root{--encre:#1b1a17;--papier:#fbf9f4;--gris:#5f5b52;--or:#8a6a2f;--filet:#ddd6c8}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9e5db;color:var(--encre);
+    font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.72}
+  .livre{max-width:150mm;margin:0 auto;background:var(--papier);padding:24mm 20mm 20mm;
+    box-shadow:0 8px 30px rgba(0,0,0,.13)}
+  .titre-page{text-align:center;padding:16mm 0 20mm;border-bottom:1px solid var(--filet)}
+  .titre-page .sur{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--or);font-family:-apple-system,"Segoe UI",Arial,sans-serif}
+  h1{font-size:34px;line-height:1.15;margin:14px 0 8px;font-weight:400;letter-spacing:-.01em}
+  .titre-page .sous{font-style:italic;color:var(--gris);font-size:17px;margin:0}
+  .titre-page .auteur{margin-top:22px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gris);font-family:-apple-system,"Segoe UI",Arial,sans-serif}
+  h2{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--or);
+    font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-weight:700;
+    margin:14mm 0 5mm;text-align:center}
+  h2 span{display:block;font-size:19px;letter-spacing:0;text-transform:none;color:var(--encre);
+    font-family:Georgia,serif;font-weight:400;margin-top:6px}
+  p{margin:0 0 10px;text-align:justify;hyphens:auto}
+  p.drop:first-letter{float:left;font-size:52px;line-height:.82;padding:4px 6px 0 0;color:var(--or)}
+  .sep{text-align:center;color:var(--or);margin:9mm 0;letter-spacing:.6em;font-size:12px}
+  .epilogue{background:#f4f0e6;border-left:3px solid var(--or);padding:8mm 9mm;margin-top:12mm}
+  .epilogue h3{margin:0 0 6px;font-size:16px;font-family:-apple-system,"Segoe UI",Arial,sans-serif}
+  .epilogue ul{margin:0;padding-left:20px;color:#3c3831;font-size:15px;line-height:1.75}
+  .colophon{margin-top:14mm;padding-top:6mm;border-top:1px solid var(--filet);
+    font-size:11.5px;color:var(--gris);text-align:center;font-family:-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.8}
+  @page{size:A5;margin:0}
+  @media print{
+    body{background:#fff;font-size:10.6pt}
+    .livre{max-width:none;box-shadow:none;padding:16mm 15mm 14mm}
+    h2{page-break-before:always}
+    h2:first-of-type{page-break-before:avoid}
+    .titre-page{padding:26mm 0 18mm;page-break-after:always}
+    p{orphans:2;widows:2}
+  }
+</style>
+</head>
+<body>
+<div class="livre">
+
+  <div class="titre-page">
+    <div class="sur">Roman court</div>
+    <h1>Le Voyage<br>d'une Page Web</h1>
+    <p class="sous">Ce qui se passe dans les secondes où l'on croit qu'il ne se passe rien</p>
+    <div class="auteur">M'Boua Bogui Bony Maurice</div>
+  </div>
+
+  <h2>Chapitre premier<span>Le clic</span></h2>
+  <p class="drop">À vingt-deux heures quarante, la boutique d'Awa sent encore le coton neuf. Les rouleaux de wax s'alignent contre le mur comme des soldats fatigués, et la lampe du comptoir jette une lumière jaune sur le carnet de commandes ouvert. Nina est assise sur le tabouret, le téléphone entre les genoux.</p>
+  <p>— Le dossier doit partir avant minuit, dit-elle. Sinon la bourse, c'est fini.</p>
+  <p>Awa ne répond pas tout de suite. Elle essuie ses mains au torchon, regarde l'écran du vieil ordinateur du cybercafé, à deux rues de là, où elle a envoyé sa nièce. Nina est revenue parce que la page ne s'ouvre pas. Une page blanche, avec un petit cercle qui tourne, et l'heure qui avance.</p>
+  <p>— Tu as vérifié la connexion ?</p>
+  <p>— J'ai redémarré la box deux fois.</p>
+  <p>Awa pose la main sur l'écran comme on touche le front d'un enfant qui a de la fièvre. Elle ne sait pas ce qu'il y a derrière. Personne ne le sait, et c'est peut-être pour cela que tout le monde redémarre au hasard.</p>
+  <p>Ce qu'Awa ignore, ce que Nina ignore, c'est qu'au moment même où son doigt est retombé sur la touche, une chose minuscule s'est mise en route : une demande. Un mot poli, presque timide. <em>Bonjour, je voudrais la page d'accueil du site de la bourse.</em></p>
+  <p>Ce mot s'appelle une requête. Il vient de partir. Il a neuf cents kilomètres de ville à traverser, et quarante secondes pour arriver.</p>
+
+  <h2>Chapitre deux<span>Le registre des noms</span></h2>
+  <p>La requête ne connaît pas les noms. Elle ne sait pas ce qu'est « bourse.gouv.ci ». Elle ne connaît que des chiffres, des suites de nombres séparés par des points, comme des numéros de porte dans une ville immense où aucune rue ne porte de nom.</p>
+  <p>Alors sa première étape est un bureau. On l'appelle le registre — les techniciens disent le DNS, ce qui ne veut rien dire pour personne. Dans ce bureau travaillent des employés invisibles et très pressés. Ils ont des classeurs, des notes, et surtout une mémoire courte et fidèle.</p>
+  <p>— « bourse.gouv.ci », dit la requête.</p>
+  <p>— Une seconde, répond l'employé.</p>
+  <p>Il ne cherche pas dans le grand livre du monde. Il regarde d'abord son propre carnet, celui des demandes récentes. Quelqu'un a-t-il déjà posé la question aujourd'hui ? Oui, trois fois. Alors il recopie la réponse d'hier, avec une petite note en marge : <em>valable encore une heure</em>. Cette note porte un nom savant, on l'appelle la durée de vie. Les gens qui s'y connaissent disent « le TTL ».</p>
+  <p>La requête note l'adresse et repart. Elle n'a pas perdu une seconde.</p>
+  <p>C'est ici que se joue la première des cinq grandes pannes. Si le registre est fermé, muet, ou s'il répond qu'il ne connaît pas ce nom, tout s'arrête là. On voit alors cette phrase que tout le monde a lue au moins une fois : <em>ce site est introuvable</em>. Ce n'est pas le site qui est absent. C'est son adresse qu'on n'a pas su trouver.</p>
+  <p>Derrière l'écran, Nina ne le sait pas encore, mais elle vient de franchir la première porte. Et le cercle, sur son écran, a cessé de tourner dans le vide : il tourne maintenant pour de bon.</p>
+
+  <h2>Chapitre trois<span>Les carrefours</span></h2>
+  <p>L'adresse en poche, la requête entre dans la ville. Elle ne va pas tout droit. Rien ne va tout droit.</p>
+  <p>Elle passe par la maison d'Awa, par un petit boîtier gris qui ronronne derrière la télévision, puis par un bâtiment sans fenêtre où des milliers de fils se croisent — on l'appelle l'opérateur, et personne n'y entre jamais. Ensuite viennent les carrefours. Il y en a sept, huit, parfois quinze. À chacun, un agent lève la main, lit l'adresse, et indique la direction.</p>
+  <p>— À droite. Non, l'autre droite. Voilà.</p>
+  <p>Parfois un carrefour est embouteillé. La requête attend. Une seconde, deux, dix. C'est long, dix secondes, quand une bourse ferme à minuit. C'est à cet endroit précis que se produisent les lenteurs qu'on attribue au site alors qu'elles viennent de la route.</p>
+  <p>Il y a autre chose, que la requête remarque sans comprendre : certaines villes ont des entrepôts. Des bâtiments immenses, remplis de copies de tout ce que le monde consulte. Quand la requête approche, un employé lui dit : <em>inutile d'aller plus loin, la page que tu cherches, nous en avons une copie fraîche, à trois rues d'ici.</em> On appelle ces entrepôts des CDN. C'est pourquoi un même site semble rapide à Abidjan et lent à Korhogo, alors que le site, lui, n'a pas changé.</p>
+  <p>La requête bifurque. La porte approche.</p>
+
+  <h2>Chapitre quatre<span>La porte à deux clés</span></h2>
+  <p>Devant elle se dresse une porte sans poignée. Aucune serrure visible, seulement deux fentes, comme deux bouches. Un panneau indique : <em>443</em>. En dessous, une phrase que la requête lit trois fois avant de comprendre : <em>ici, on ne parle pas à voix haute.</em></p>
+  <p>C'est le mur du chiffrement. Tout ce qui traverse cette porte devient illisible pour quiconque écoute sur la route — le voisin, l'opérateur, l'homme au carrefour. Nina ne le sait pas, mais ce mur la protège : le mot de passe qu'elle tapera tout à l'heure, son nom, son numéro, rien de tout cela ne circulera à découvert.</p>
+  <p>Avant d'ouvrir, la porte demande une preuve. Pas une preuve d'identité de la requête — une preuve d'identité de la maison. Elle présente un certificat, un document scellé qui dit : <em>je suis bien la maison que tu cherches, et voici jusqu'à quand ma parole est valable.</em></p>
+  <p>La requête vérifie le sceau. Il est bon. La date, en revanche, est la deuxième grande panne du monde : un certificat périmé. Le jour où le sceau expire, la porte se referme, et le navigateur affiche un écran rouge que les gens prennent pour un virus. Ce n'est pas un virus. C'est un document dont la date est dépassée — et cela s'arrange en dix minutes, à condition de savoir où regarder.</p>
+  <p>Le sceau est valide. La porte s'ouvre en deux temps, comme une respiration.</p>
+
+  <h2>Chapitre cinq<span>La conversation</span></h2>
+  <p>Derrière la porte, il n'y a pas de salle. Il y a un comptoir, et derrière le comptoir un homme très calme qui ressemble à un bibliothécaire.</p>
+  <p>— Que puis-je pour vous ?</p>
+  <p>— Je voudrais la page d'accueil.</p>
+  <p>— Laquelle ? Il y a la version d'aujourd'hui, la version d'hier, celle pour les téléphones, celle pour les ordinateurs. Vous êtes qui, et vous venez d'où ?</p>
+  <p>La requête ne s'étonne pas. Elle sait qu'on ne demande pas seulement une page : on dit d'où l'on vient, avec quel appareil, dans quelle langue, et ce qu'on accepte de recevoir. Le bibliothécaire écoute, hoche la tête, puis pose sur le comptoir une enveloppe.</p>
+  <p>Sur l'enveloppe, un chiffre. <em>200.</em></p>
+  <p>— Tout va bien, dit-il. Voici votre page.</p>
+  <p>Ce chiffre est une langue à lui seul. <em>200</em>, c'est oui. <em>301</em>, c'est « ce n'est plus ici, allez là-bas ». <em>403</em>, c'est « vous n'avez pas le droit ». <em>404</em>, c'est « cette page n'existe pas ». <em>500</em>, c'est « j'ai essayé, je n'ai pas réussi ». Et <em>503</em>, c'est « je suis débordé, revenez ».</p>
+  <p>Nina, sur son tabouret, ne verra jamais ces chiffres. Pourtant ils expliquent presque toutes les colères du monde numérique : on croit que le site est cassé, alors qu'il nous dit poliment qu'il ne nous connaît pas, ou qu'il n'a plus la page, ou qu'il est en train de tomber.</p>
+  <p>Le bibliothécaire glisse l'enveloppe. La requête la prend et repart, plus vite qu'à l'aller : le chemin, maintenant, elle le connaît.</p>
+
+  <h2>Chapitre six<span>L'atelier du peintre</span></h2>
+  <p>L'enveloppe arrive enfin. Mais ce n'est pas une page. Ce sont des instructions — du texte, des codes, des renvois, comme les feuilles d'un patron de couture qu'Awa déplie sur son comptoir.</p>
+  <p>Dans l'ordinateur, un atelier s'ouvre. Des ouvriers s'emparent des feuilles. Les uns montent la structure : les murs, les portes, les pièces — on appelle cela le DOM, et c'est simplement le plan de la maison. D'autres appliquent les couleurs et les mesures : c'est le CSS, la peinture.</p>
+  <p>Puis arrive un enfant. On l'appelle JavaScript, et il ne tient pas en place. Il déplace les meubles, ouvre des tiroirs, interroge des inconnus, ajoute des boutons qui n'existaient pas sur le patron. Sans lui, la page serait un beau mur immobile. Avec lui, elle devient une maison où l'on peut cliquer.</p>
+  <p>C'est ici que se joue la panne la plus déroutante de toutes. Parfois l'enveloppe arrive bien, le code <em>200</em> s'affiche, tout est en ordre — et l'écran reste blanc. Parce que l'enfant s'est disputé avec un mur, ou qu'il attend un tiroir qui n'arrive jamais. Le serveur, lui, a fait son travail. Le problème est entièrement dans l'atelier.</p>
+  <p>Ce soir-là, dans l'atelier, tout se passe bien. La peinture sèche. Les murs tiennent. La page apparaît.</p>
+
+  <h2>Chapitre sept<span>Le silence</span></h2>
+  <p>Mais la page qui apparaît n'est pas la bonne. Ce n'est pas le formulaire de la bourse. C'est un message, en petits caractères, qui dit à peu près ceci : <em>le service est momentanément indisponible.</em></p>
+  <p>Nina lit la phrase deux fois, puis regarde l'heure. Vingt-trois heures onze.</p>
+  <p>— Awa. Ça ne marche toujours pas.</p>
+  <p>Awa s'approche. Elle ne comprend pas ce qui se passe, mais elle sait une chose : ce n'est pas en répétant le même geste qu'on répare. Elle a appris cela dans un autre domaine, celui des tissus. Quand une couture rate, on ne recoud pas par-dessus : on défait, on regarde, on comprend.</p>
+  <p>— On va chercher où ça casse, dit-elle. Pas tout redémarrer. Chercher.</p>
+  <p>Elle prend une feuille du carnet de commandes, la retourne, et écrit cinq mots en haut de la page. Cinq mots qu'un technicien lui avait montrés, un jour, à l'époque où elle vendait encore sur un marché en ligne.</p>
+  <p><em>Le nom. La route. La porte. La réponse. La peinture.</em></p>
+  <p>— Chaque panne est dans un de ces cinq endroits, dit-elle. On va les vérifier un par un, dans l'ordre. Et on saura.</p>
+
+  <h2>Chapitre huit<span>La cinquième commande</span></h2>
+  <p>Elles s'installent devant l'ordinateur du cybercafé. Le patron, qui ferme à minuit, leur laisse la place et retourne à sa télévision.</p>
+  <p>— D'abord le nom.</p>
+  <p>Nina tape une commande, courte, que sa tante lui dicte. Une ligne apparaît : une adresse, des chiffres. Le nom existe et se résout. <em>Donc ce n'est pas le registre.</em> Elles passent à la suite. Awa barre le premier mot sur sa feuille.</p>
+  <p>— Ensuite la route.</p>
+  <p>Une autre commande. Des lignes défilent, avec des durées à droite. Deux carrefours mettent cent quatre-vingts millisecondes chacun — beaucoup, mais rien de mortel. La route est lente, pas coupée. Awa barre le deuxième mot.</p>
+  <p>— La porte.</p>
+  <p>C'est là que tout se joue. La commande interroge le sceau du certificat et affiche une date. Nina lit à voix haute : <em>notAfter</em>. Puis elle regarde l'écran, puis sa tante.</p>
+  <p>— Il a expiré hier, dit-elle. Le certificat du site a expiré hier.</p>
+  <p>Elles restent un instant silencieuses. C'est donc cela. Ce n'est ni la box, ni le réseau, ni le téléphone. C'est un document administratif, quelque part dans un serveur, dont la date est dépassée — et qui ferme la porte à tout le monde, poliment, depuis vingt-quatre heures.</p>
+  <p>Awa regarde sa feuille. Trois mots barrés, deux encore intacts.</p>
+  <p>— Il nous reste la réponse et la peinture, dit-elle. Mais on n'a plus besoin. On a trouvé.</p>
+
+  <h2>Chapitre neuf<span>Vingt-trois heures quarante-sept</span></h2>
+  <p>Elles n'ont pas réparé le site de la bourse. Elles ne le pouvaient pas : le certificat appartient à ceux qui gèrent le site, et personne, dans cette boutique de tissus, n'a la clé de cette porte-là.</p>
+  <p>Mais elles ont fait autre chose, et c'est ce qui compte à cette heure-ci. Nina a cherché le numéro de l'assistance, appelé, expliqué en trois phrases ce qu'elle avait vu. La personne au bout du fil a d'abord dit qu'il n'y avait aucun problème. Nina a répété la date exacte, celle qui s'affiche dans le certificat. Il y a eu un silence, puis un clavier.</p>
+  <p>— Vous avez raison. On corrige. Rappelez dans dix minutes.</p>
+  <p>À vingt-trois heures quarante-sept, la page s'ouvre. Le formulaire est là, avec ses champs gris et son bouton bleu. Nina remplit. Nom. Date de naissance. Établissement. Elle relit deux fois, parce qu'un dossier ne se relit jamais assez.</p>
+  <p>Puis elle clique.</p>
+  <p>Le cercle tourne. Une seconde. Deux. Trois.</p>
+  <p><em>Votre demande a bien été enregistrée.</em></p>
+  <p>Nina pose la tête sur le comptoir. Awa ne dit rien. Elle range les rouleaux de wax, un par un, comme on range une journée. Dehors, Bouaké dort à moitié, avec ses lampadaires qui clignotent et ses taxis qui klaxonnent pour personne.</p>
+
+  <h2>Chapitre dix<span>Ce qui reste</span></h2>
+  <p>Le lendemain, Nina demande à sa tante comment elle savait, pour les cinq mots.</p>
+  <p>— Je ne savais pas, dit Awa. Je savais seulement qu'il fallait arrêter de redémarrer.</p>
+  <p>C'est toute la leçon, et elle tient en une phrase que Nina répétera longtemps : devant une panne, on ne demande pas <em>est-ce que ça marche ?</em> On demande <em>à quelle étape ça casse ?</em></p>
+  <p>Le nom, la route, la porte, la réponse, la peinture. Cinq étapes, cinq responsables différents, cinq façons de réparer. Un utilisateur qui redémarre sa box espère. Une personne qui sait nommer l'étape où ça casse agit.</p>
+  <p>Entre les deux, il n'y a pas des années d'études. Il y a cinq commandes et une feuille de carnet retournée.</p>
+
+  <div class="epilogue">
+    <h3>Ce que Nina a appris sans s'en apercevoir</h3>
+    <ul>
+      <li><b>Le nom</b> — un site s'appelle par un nom, mais se trouve par une adresse. Le registre (DNS) fait la traduction, et garde la réponse en mémoire quelques minutes.</li>
+      <li><b>La route</b> — les données traversent des carrefours. Une lenteur peut venir du chemin, pas du site.</li>
+      <li><b>La porte</b> — le certificat prouve l'identité du site et porte une date d'expiration. Expiré, il ferme tout, à tout le monde.</li>
+      <li><b>La réponse</b> — les codes 200, 301, 403, 404, 500, 503 disent précisément ce qui se passe. Ce sont des phrases, pas des erreurs.</li>
+      <li><b>La peinture</b> — une page peut arriver intacte et rester blanche : le problème est alors dans le navigateur, pas sur le serveur.</li>
+    </ul>
+  </div>
+
+  <div class="colophon">
+    <p><em>Le Voyage d'une Page Web</em> — roman court<br>
+    © 2026 M'Boua Bogui Bony Maurice · Bouaké, Côte d'Ivoire<br>
+    Toute ressemblance avec une boutique de tissus existante serait une preuve de bon goût.</p>
+  </div>
+
+</div>
+</body>
+</html>
